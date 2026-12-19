@@ -1,0 +1,72 @@
+{
+  "categories": [
+    { "id": 1, "name": "Smartphones" },
+    { "id": 2, "name": "Laptops" },
+    { "id": 3, "name": "Headphones" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "title": "iPhone 16",
+      "category": "Smartphones",
+      "price": 449990,
+      "imageUrl": "http://localhost:3000/images/product-1.svg"
+    },
+    {
+      "id": 2,
+      "title": "Samsung Galaxy S25",
+      "category": "Smartphones",
+      "price": 399990,
+      "imageUrl": "http://localhost:3000/images/product-2.svg"
+    },
+    {
+      "id": 3,
+      "title": "Google Pixel 9",
+      "category": "Smartphones",
+      "price": 329990,
+      "imageUrl": "http://localhost:3000/images/product-3.svg"
+    },
+    {
+      "id": 4,
+      "title": "MacBook Air 13″",
+      "category": "Laptops",
+      "price": 649990,
+      "imageUrl": "http://localhost:3000/images/product-4.svg"
+    },
+    {
+      "id": 5,
+      "title": "ASUS Zenbook 14",
+      "category": "Laptops",
+      "price": 529990,
+      "imageUrl": "http://localhost:3000/images/product-5.svg"
+    },
+    {
+      "id": 6,
+      "title": "Lenovo IdeaPad Slim 5",
+      "category": "Laptops",
+      "price": 389990,
+      "imageUrl": "http://localhost:3000/images/product-6.svg"
+    },
+    {
+      "id": 7,
+      "title": "AirPods Max",
+      "category": "Headphones",
+      "price": 289990,
+      "imageUrl": "http://localhost:3000/images/product-7.svg"
+    },
+    {
+      "id": 8,
+      "title": "Sony WH-1000XM5",
+      "category": "Headphones",
+      "price": 179990,
+      "imageUrl": "http://localhost:3000/images/product-8.svg"
+    },
+    {
+      "id": 9,
+      "title": "Marshall Major V",
+      "category": "Headphones",
+      "price": 79990,
+      "imageUrl": "http://localhost:3000/images/product-9.svg"
+    }
+  ]
+}

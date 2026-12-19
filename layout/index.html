@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tech Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="#" aria-label="Tech Store, главная"
+          ><span class="header__mark">t<span>.</span></span
+          >Tech Store</a
+        ><span class="header__caption">Технологии ближе, чем кажется</span
+        ><a class="header__cart" href="#cart" aria-label="Корзина, 2 товара"
+          ><svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M3 3h2l3 12h11l2-8H6" />
+            <circle cx="9" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" /></svg
+          ><span>Корзина</span><b>2</b></a
+        >
+      </div>
+    </header>
+
+    <main class="store">
+      <section class="store__intro">
+        <p class="eyebrow">ТЕХНИКА ДЛЯ ВАШЕГО РИТМА</p>
+        <h1>Большие идеи.<br />Отличная техника<span>.</span></h1>
+        <p class="store__subtitle">
+          Любимые устройства для работы, музыки и всего, что вдохновляет.
+        </p>
+        <span class="store__label">Коллекция / 2026</span>
+      </section>
+      <div class="store__layout">
+        <!-- Products -->
+        <section class="products" aria-labelledby="catalog-title">
+          <div class="products__heading">
+            <h2 id="catalog-title">Каталог товаров</h2>
+            <span>9 товаров</span>
+          </div>
+          <div class="products__filters">
+            <label class="products__search"
+              ><span class="sr-only">Поиск по названию</span
+              ><svg
+                width="19"
+                height="19"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="6" />
+                <path d="m15 15 6 6" /></svg
+              ><input
+                type="search"
+                placeholder="Найти своё устройство" /></label
+            ><label
+              ><span class="sr-only">Категория</span
+              ><select>
+                <option value="">Все категории</option>
+                <option>Smartphones</option>
+                <option>Laptops</option>
+                <option>Headphones</option>
+              </select></label
+            >
+          </div>
+          <div class="products__grid">
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-1.svg"
+                  alt="iPhone 16"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Smartphones</p>
+                <h3 class="product-card__title">iPhone 16</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">449 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-2.svg"
+                  alt="Samsung Galaxy S25"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Smartphones</p>
+                <h3 class="product-card__title">Samsung Galaxy S25</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">399 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-3.svg"
+                  alt="Google Pixel 9"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Smartphones</p>
+                <h3 class="product-card__title">Google Pixel 9</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">329 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-4.svg"
+                  alt="MacBook Air 13″"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Laptops</p>
+                <h3 class="product-card__title">MacBook Air 13″</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">649 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-5.svg"
+                  alt="ASUS Zenbook 14"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Laptops</p>
+                <h3 class="product-card__title">ASUS Zenbook 14</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">529 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-6.svg"
+                  alt="Lenovo IdeaPad Slim 5"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Laptops</p>
+                <h3 class="product-card__title">Lenovo IdeaPad Slim 5</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">389 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-7.svg"
+                  alt="AirPods Max"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Headphones</p>
+                <h3 class="product-card__title">AirPods Max</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">289 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-8.svg"
+                  alt="Sony WH-1000XM5"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Headphones</p>
+                <h3 class="product-card__title">Sony WH-1000XM5</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">179 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+            <!-- Product Card -->
+            <article class="product-card">
+              <div class="product-card__image">
+                <img
+                  class="product-card__picture"
+                  src="../public/images/product-9.svg"
+                  alt="Marshall Major V"
+                  width="240"
+                  height="178"
+                />
+              </div>
+              <div class="product-card__body">
+                <p class="product-card__category">Headphones</p>
+                <h3 class="product-card__title">Marshall Major V</h3>
+                <div class="product-card__bottom">
+                  <strong class="product-card__price">79 990 ₸</strong
+                  ><button
+                    class="product-card__add"
+                    type="button"
+                    aria-label="Добавить товар в корзину"
+                  >
+                    +
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <template id="products-loading"
+            ><div class="state" role="status">
+              <span class="state__icon">◌</span>
+              <h3>Загружаем товары</h3>
+              <p>Ещё немного — и можно выбирать.</p>
+            </div></template
+          ><template id="products-error"
+            ><div class="state" role="alert">
+              <span class="state__icon">!</span>
+              <h3>Не удалось загрузить товары</h3>
+              <p>Проверьте соединение и попробуйте ещё раз.</p>
+              <button class="button" type="button">Повторить</button>
+            </div></template
+          ><template id="products-empty"
+            ><div class="state">
+              <span class="state__icon">⌕</span>
+              <h3>Ничего не найдено</h3>
+              <p>Попробуйте другое название или категорию.</p>
+            </div></template
+          >
+        </section>
+        <!-- Cart -->
+        <aside class="cart" id="cart" aria-labelledby="cart-title">
+          <div class="cart__heading">
+            <h2 id="cart-title">Ваша корзина</h2>
+            <span>2</span>
+          </div>
+          <p class="cart__caption">Хороший выбор начинается здесь</p>
+          <div class="cart__items">
+            <article class="cart__item">
+              <img
+                src="../public/images/product-1.svg"
+                alt="iPhone 16"
+                width="62"
+                height="70"
+              />
+              <div class="cart__details">
+                <h3>iPhone 16</h3>
+                <p>449 990 ₸</p>
+                <div class="cart__actions">
+                  <div class="cart__quantity">
+                    <button
+                      type="button"
+                      aria-label="Уменьшить количество iPhone 16"
+                    >
+                      −</button
+                    ><span>1</span
+                    ><button
+                      type="button"
+                      aria-label="Увеличить количество iPhone 16"
+                    >
+                      +
+                    </button>
+                  </div>
+                  <button
+                    type="button"
+                    class="cart__remove"
+                    aria-label="Удалить iPhone 16"
+                  >
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+            <article class="cart__item">
+              <img
+                src="../public/images/product-8.svg"
+                alt="Sony WH-1000XM5"
+                width="62"
+                height="70"
+              />
+              <div class="cart__details">
+                <h3>Sony WH-1000XM5</h3>
+                <p>179 990 ₸</p>
+                <div class="cart__actions">
+                  <div class="cart__quantity">
+                    <button
+                      type="button"
+                      aria-label="Уменьшить количество Sony WH-1000XM5"
+                    >
+                      −</button
+                    ><span>1</span
+                    ><button
+                      type="button"
+                      aria-label="Увеличить количество Sony WH-1000XM5"
+                    >
+                      +
+                    </button>
+                  </div>
+                  <button
+                    type="button"
+                    class="cart__remove"
+                    aria-label="Удалить Sony WH-1000XM5"
+                  >
+                    Удалить
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <div class="cart__summary">
+            <div><span>Количество товаров</span><strong>2 шт.</strong></div>
+            <div class="cart__total">
+              <span>Итого</span><strong>629 980 ₸</strong>
+            </div>
+          </div>
+          <p class="cart__note">Демонстрационная корзина</p>
+          <template id="cart-empty"
+            ><div class="state">
+              <span class="state__icon">＋</span>
+              <h3>Здесь пока пусто</h3>
+              <p>Добавьте понравившуюся технику из каталога.</p>
+            </div></template
+          >
+        </aside>
+      </div>
+      <footer class="store__footer">
+        <span>Tech Store © 2026</span
+        ><span>Учебный магазин · Angular practical exam</span>
+      </footer>
+    </main>
+    <!-- Toast -->
+    <aside class="toast" role="status" aria-live="polite" aria-atomic="true">
+      <span class="toast__icon" aria-hidden="true">
+        <svg
+          width="18"
+          height="18"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="m5 12 4 4L19 6" />
+        </svg>
+      </span>
+      <div class="toast__content">
+        <p class="toast__title">Товар добавлен</p>
+        <p class="toast__message">iPhone 16 добавлен в корзину</p>
+      </div>
+      <button
+        class="toast__close"
+        type="button"
+        aria-label="Закрыть уведомление"
+      >
+        <svg
+          width="16"
+          height="16"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+    </aside>
+  </body>
+</html>
